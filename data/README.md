@@ -87,6 +87,7 @@ Five tab-separated files sit beside the page. They hold 874 papers; 4,267 claims
 - Verdicts were judged by a language model, not by a person.
 - Tables were built by models and no person re-read them.
 - A quote being found shows the sentence exists, not that it supports the claim.
+- On 28 November 2026 every paper code on the page was checked against the papers’ text, after two independent audits found codes that did not hold the printed finding. Each code now names a paper that contains it, and 12 idea sentences in `ideas.tsv` were narrowed to what their papers say.
 - Identifiers starting with `ext-` are sources outside arXiv.
 
 ## How the papers were collected
