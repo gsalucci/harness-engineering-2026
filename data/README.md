@@ -16,13 +16,13 @@ Five tab-separated files sit beside the page. They hold 874 papers; 4,267 claims
 - `testing`: yes if the paper is about how to test harnesses.
 - `trend`: how the paper says the harness gain moves as models get stronger: unstated, mixed, shrinks, grows or holds.
 - `finding`: one-sentence summary of what the paper found.
-- `depth`: how much of the paper was read: full or abstract.
+- `depth`: how much of the paper was read: full or abstract. The four abstract rows are not alike: one has a partial record from its text, one was never served, and two were stopped by the safeguards of the model provider.
 
 ## ideas.tsv (334 rows)
 
 - `topic`: the topic the idea was judged under.
 - `idea`: the idea, written as one sentence.
-- `regime`: how often the bare model already finishes the task where the idea applies: out-of-reach (rarely), harness-decides (sometimes, so the harness decides the outcome), harness-polishes (mostly), all, or unclear. A few rows carry other labels.
+- `regime`: how often the bare model already finishes the task where the idea applies: out-of-reach (rarely), harness-decides (sometimes, so the harness decides the outcome), harness-polishes (mostly), all, or unclear. 53 rows carry two labels joined by a comma, and one row is labelled testing-method.
 - `papers_for`: papers that support it, each as identifier:date.
 - `papers_against`: papers that argue against it, or none.
 - `newest_evidence`: date of the newest paper cited.
@@ -87,7 +87,7 @@ Five tab-separated files sit beside the page. They hold 874 papers; 4,267 claims
 - Verdicts were judged by a language model, not by a person.
 - Tables were built by models and no person re-read them.
 - A quote being found shows the sentence exists, not that it supports the claim.
-- On 28 November 2026 every paper code on the page was checked against the papers’ text, after two independent audits found codes that did not hold the printed finding. Each code now names a paper that contains it, and 12 idea sentences in `ideas.tsv` were narrowed to what their papers say.
+- On 28 November 2026 every paper code on the page was checked against the papers’ text, after two independent audits found codes that did not hold the printed finding, then checked a second time line by line by separate auditor agents. Each code now names a paper that contains it, and 14 idea sentences in `ideas.tsv` were reworded or narrowed to what their papers say. The cost figure was split in two: about 1.2 to 10.7 times in cost, and about 40 times in tokens per solved task.
 - Identifiers starting with `ext-` are sources outside arXiv.
 
 ## How the papers were collected
