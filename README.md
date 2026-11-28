@@ -79,7 +79,7 @@ $ tail -n +2 data/papers.tsv | cut -f11 | sort | uniq -c | sort -rn
       5 holds
 ```
 
-`trend` comes from each paper's abstract, judged by a small model, and 825 of 874 state nothing. The 24 papers with a stated direction are a lead, not a finding.
+`trend` comes from each paper's abstract, judged by a small model, and 825 of 874 state nothing and 25 say the gain is mixed. The 24 papers with one stated direction are a lead, not a finding.
 
 Measured claims about frontier models, by direction (`tier` is column 9, `measured` is column 6 and `direction` is column 5 of `claims.tsv`). This matches the page's chart "Measured claims about frontier models, by period":
 

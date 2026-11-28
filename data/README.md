@@ -1,6 +1,6 @@
 # Data behind "Is harness engineering dead for big models?"
 
-Five tab-separated files sit beside the page. They hold 874 papers; 4,267 measured claims and 4,378 designs, each with a word-for-word quote and a column saying whether a script found the quote in the paper; 539 design patterns grouped from the designs; and 334 ideas judged one topic at a time by a language model, each with the papers for and against and a status. Every file has one header row. Paper identifiers are arXiv numbers (for example 2603.05344) or start with `ext-` (sources outside arXiv).
+Five tab-separated files sit beside the page. They hold 874 papers; 4,267 claims (3,735 measured, 532 argued without a measurement) and 4,378 designs, each with a word-for-word quote and a column saying whether a script found the quote in the paper; 539 design patterns grouped from the designs; and 334 ideas judged one topic at a time by a language model, each with the papers for and against and a status. Every file has one header row. Paper identifiers are arXiv numbers (for example 2603.05344) or start with `ext-` (sources outside arXiv).
 
 ## papers.tsv (874 rows)
 
@@ -28,7 +28,7 @@ Five tab-separated files sit beside the page. They hold 874 papers; 4,267 measur
 - `newest_evidence`: date of the newest paper cited.
 - `models`: models named in the evidence.
 - `best_evidence`: the strongest measured result, with its paper.
-- `evidence_quality`: a rating (weak, medium) followed by the reason.
+- `evidence_quality`: a rating (weak, medium, strong) followed by the reason.
 - `why`: the reason for the status.
 - `status`: the verdict: survived, contested, stale, unmeasured or superseded.
 
@@ -77,7 +77,7 @@ Five tab-separated files sit beside the page. They hold 874 papers; 4,267 measur
 - `standing`: how common the pattern is: consensus, common, rare or outlier.
 - `opposes`: another pattern it disagrees with, or none.
 - `novelty`: known, or novel with a reason.
-- `verdict`: the verdict (survived, contested, stale or not judged) with a reason.
+- `verdict`: the verdict (survived, contested, stale, unmeasured or not judged) with a reason.
 - `recommendation`: a build or test advice line for a reader.
 - `paper_count`: number of papers in `papers`.
 - `measured_count`: number of papers in `papers_measured`.
@@ -93,7 +93,7 @@ Five tab-separated files sit beside the page. They hold 874 papers; 4,267 measur
 
 - arXiv: the public listing interface was searched over first-version dates from 1 March to 17 November 2026, in two-month windows, with these queries: "harness engineering"; "agent harness"; "agentic harness"; "coding agent" together with harness; "evaluation harness" together with agent; "model harness"; harness in the title together with agent or LLM in the abstract; "agent scaffold" or "agent scaffolding".
 - A candidate was kept only if its title or abstract contains "harness" or "scaffold" and, judged by a language model from title and abstract, harnesses or scaffolds for language-model agents are a main subject. Other uses of the word (wiring, hardware test rigs) were dropped.
-- 37 papers come from outside arXiv, found by web search (OpenReview, ACL Anthology, open-access items of the ACM Digital Library and IEEE Xplore, Semantic Scholar, Zenodo, SSRN, TechRxiv, technical reports), and only where a PDF was openly available.
+- 37 papers come from outside arXiv, found by web search, and only where a PDF was openly available. They come from SSRN (16), OpenReview (8), Preprints.org (7), Zenodo (3), ACL Anthology (2) and one company white paper (1).
 - This is a keyword collection, not a complete census: a paper about agent harnesses that uses none of these words is missing. The exact query list differed slightly between date windows.
 
-By Giancarmine Salucci. Last updated 24 November 2026. Licence: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/. Quoted sentences belong to the authors of the papers they come from.
+By Giancarmine Salucci. Last updated 28 November 2026. Licence: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/. Quoted sentences belong to the authors of the papers they come from.

@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Salucci
     given-names: Giancarmine
-date-released: 2026-11-24
+date-released: 2026-11-28
 url: https://gsalucci.github.io/harness-engineering-2026/
 repository-code: https://github.com/gsalucci/harness-engineering-2026
 license: CC-BY-4.0
